@@ -7,7 +7,7 @@
 
 - 👯 I’m looking to collaborate on **AI/ML Projects**
 
-- 💬 Ask me about **RAGs, Prompt Engineering, Langgraph and Langchain**
+- 💬 Ask me about **ML Models, Nueral Networks, PyTorch, RAGs, AI Agents, Langgraph and Langchain**
 
 - 📫 How to reach me **fenaz@911gmail.com**
 
