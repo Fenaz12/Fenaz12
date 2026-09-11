@@ -1,16 +1,6 @@
 <h1 align="center">Hi 👋, I'm Mohamed Fenaz</h1>
 <h3 align="center">A passionate AI/ML Engineer from Sri Lanka</h3>
 
-- 🔭 I’m currently working on [an Hybrid RAG app](https://docnexus-frontend.onrender.com/)
-
-- 🌱 I’m currently learning **PyTorch**
-
-- 👯 I’m looking to collaborate on **AI/ML Projects**
-
-- 💬 Ask me about **ML Models, Nueral Networks, PyTorch, RAGs, AI Agents, Langgraph and Langchain**
-
-- 📫 How to reach me **fenaz@911gmail.com**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/fenaz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="fenaz" height="30" width="40" /></a>
